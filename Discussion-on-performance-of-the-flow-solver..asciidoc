@@ -1,4 +1,4 @@
-`Flat profile:
+Flat profile:
 
 Each sample counts as 0.01 seconds.
   %   cumulative   self              self     total           
@@ -720,4 +720,3 @@ Each sample counts as 0.01 seconds.
   0.00    290.05     0.00        1     0.00     0.00  std::_Rb_tree::_M_copy(std::_Rb_tree_node const*, std::_Rb_tree_node*)
   0.00    290.05     0.00        1     0.00     0.00  std::_Rb_tree::_M_get_insert_unique_pos(int const&)
   0.00    290.05     0.00        1     0.00     0.00  std::basic_string std::operator+(std::basic_string const&, char const*)
-`
